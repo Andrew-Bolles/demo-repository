@@ -20,6 +20,10 @@ padding: 6em
 
 ## About the Site
 
+This project of a site was made for a MSU final project. So, as this is being presented hello class. Further, I do not know if people are going to read this any further so like.
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Soluta omnis nisi libero aute velit sed sint sint sunt ullamco. Qui omnis omnis cumque et et nulla consequatur occaecat culpa. Harum pariatur libero et eum ipsum. Tempor dolor do id est molestias quidem corrupti odio nihil occaecat fugiat.
+
 ## About CollectionBuilder CSV
 
 This demo collection features items from the University of Idaho Library's [Digital Collections](https://www.lib.uidaho.edu/digital/), and is build using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv).
